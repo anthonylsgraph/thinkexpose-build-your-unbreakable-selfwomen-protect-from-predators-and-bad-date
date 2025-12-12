@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thinkexpose: Your Shield in Modern Society</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            background: #000;
+        }
+
+        body {
+            background: #000;
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Animated Background */
+        .bg-animation {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            min-height: 100%;
+            z-index: 0;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .bg-circle {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(0, 51, 153, 0.3), transparent);
+            animation: float 20s infinite ease-in-out;
+        }
+
+        .bg-circle:nth-child(1) {
+            width: 300px;
+            height: 300px;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .bg-circle:nth-child(2) {
+            width: 200px;
+            height: 200px;
+            top: 60%;
+            right: 15%;
+            animation-delay: 5s;
+        }
+
+        .bg-circle:nth-child(3) {
+            width: 250px;
+            height: 250px;
+            bottom: 10%;
+            left: 50%;
+            animation-delay: 10s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(50px, -50px) scale(1.1); }
+            66% { transform: translate(-30px, 30px) scale(0.9); }
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #001a4d 0%, #003399 100%);
+            border-radius: 20px;
+            margin: 20px;
+            box-shadow: 0 10px 40px rgba(0, 51, 153, 0.5);
+            animation: slideDown 1s ease-out;
+            position: relative;
+            z-index: 2;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .logo-container {
+            margin-bottom: 30px;
+        }
+
+        .logo-text {
+            font-size: 5em;
+            font-weight: 900;
+            letter-spacing: 15px;
+            margin-bottom: -10px;
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            color: #fff;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+
+        .logo-exposed {
+            font-size: 2.5em;
+            font-weight: 900;
+            color: #fff;
+            letter-spacing: 8px;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+            font-family: 'Impact', 'Arial Black', sans-serif;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #b3d9ff;
+            margin-bottom: 10px;
+        }
+
+        .author {
+            font-size: 1.1em;
+            color: #80bfff;
+            margin-top: 20px;
+        }
+
+        nav {
+            background: #001a33;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 15px;
+            border: 2px solid #003399;
+            position: sticky;
+            top: 20px;
+            z-index: 100;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        nav button {
+            background: linear-gradient(135deg, #003399, #0059b3);
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        nav button::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        nav button:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        nav button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(0, 89, 179, 0.5);
+        }
+
+        .module {
+            background: linear-gradient(135deg, #001a33 0%, #002b5c 100%);
+            margin: 30px 20px;
+            padding: 40px;
+            border-radius: 20px;
+            border: 2px solid #003399;
+            box-shadow: 0 8px 30px rgba(0, 51, 153, 0.3);
+            animation: fadeInUp 0.8s ease-out;
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .module h2 {
+            font-size: 2.5em;
+            color: #66b3ff;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .module h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, #003399, transparent);
+        }
+
+        .module h3 {
+            font-size: 1.8em;
+            color: #80bfff;
+            margin: 30px 0 15px;
+        }
+
+        .module h4 {
+            font-size: 1.4em;
+            color: #99ccff;
+            margin: 20px 0 10px;
+        }
+
+        .module p, .module li {
+            line-height: 1.8;
+            color: #cce6ff;
+            margin-bottom: 15px;
+        }
+
+        .module ul, .module ol {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-card {
+            background: rgba(0, 51, 153, 0.2);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #003399;
+            text-align: center;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .stat-card:hover {
+            transform: scale(1.05) rotate(2deg);
+            background: rgba(0, 51, 153, 0.4);
+            box-shadow: 0 10px 30px rgba(0, 102, 255, 0.4);
+        }
+
+        .stat-number {
+            font-size: 2.5em;
+            color: #0066ff;
+            font-weight: bold;
+            display: block;
+        }
+
+        .quote {
+            background: linear-gradient(135deg, #002b5c, #001a33);
+            padding: 25px;
+            border-left: 5px solid #0066ff;
+            margin: 25px 0;
+            font-style: italic;
+            border-radius: 10px;
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 10px rgba(0, 102, 255, 0.3); }
+            50% { box-shadow: 0 0 25px rgba(0, 102, 255, 0.6); }
+        }
+
+        .checklist {
+            background: rgba(0, 26, 51, 0.5);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin: 10px 0;
+            background: rgba(0, 51, 153, 0.2);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .checklist-item:hover {
+            background: rgba(0, 51, 153, 0.4);
+            transform: translateX(10px);
+        }
+
+        .checklist-item input[type="checkbox"] {
+            width: 25px;
+            height: 25px;
+            margin-right: 15px;
+            cursor: pointer;
+            accent-color: #0066ff;
+        }
+
+        .affirmation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .affirmation-card {
+            background: linear-gradient(135deg, #003399, #001a4d);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #0066ff;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .affirmation-card:hover {
+            transform: translateY(-10px) rotate(1deg);
+            box-shadow: 0 15px 40px rgba(0, 102, 255, 0.5);
+        }
+
+        .red-flag {
+            background: rgba(153, 0, 0, 0.2);
+            border-left: 4px solid #cc0000;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .red-flag:hover {
+            background: rgba(153, 0, 0, 0.4);
+            transform: translateX(5px);
+        }
+
+        .progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: rgba(0, 51, 153, 0.3);
+            z-index: 1000;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #0066ff, #00ccff);
+            width: 0%;
+            transition: width 0.3s ease;
+            box-shadow: 0 0 10px #0066ff;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #0066ff, #003399);
+            color: #fff;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1em;
+            cursor: pointer;
+            margin: 20px 10px;
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 20px rgba(0, 102, 255, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 40px rgba(0, 102, 255, 0.7);
+        }
+
+        .script-box {
+            background: rgba(0, 51, 153, 0.3);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #0066ff;
+        }
+
+        footer {
+            background: #001a33;
+            padding: 40px;
+            text-align: center;
+            margin-top: 50px;
+            border-top: 3px solid #003399;
+            position: relative;
+            z-index: 1;
+        }
+
+        .case-study {
+            background: rgba(0, 51, 153, 0.15);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 25px 0;
+            border: 2px solid #0066ff;
+        }
+
+        .example-box {
+            background: rgba(0, 102, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 3px solid #0066ff;
+        }
+
+        @media (max-width: 768px) {
+            .logo-text { font-size: 3em; letter-spacing: 8px; }
+            .logo-exposed { font-size: 1.5em; }
+            .module h2 { font-size: 1.8em; }
+            nav ul { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div style="position: relative; background: #000; min-height: 100vh;">
+        <div class="bg-animation">
+            <div class="bg-circle"></div>
+            <div class="bg-circle"></div>
+            <div class="bg-circle"></div>
+        </div>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-text">THINK</div>
+            <div class="logo-exposed">EXPOSED</div>
+        </div>
+        <p class="subtitle">Building Your Unbreakable Foundation as a Woman</p>
+        <p class="subtitle">Protect • Empower • Thrive</p>
+        <p class="author">By Women's Experiences Around the World | 2025 Edition</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><button onclick="scrollToModule('intro')">Introduction</button></li>
+            <li><button onclick="scrollToModule('module1')">Mindset</button></li>
+            <li><button onclick="scrollToModule('module2')">Social Media</button></li>
+            <li><button onclick="scrollToModule('module3')">Dating</button></li>
+            <li><button onclick="scrollToModule('module4')">Boundaries</button></li>
+            <li><button onclick="scrollToModule('module5')">Security</button></li>
+            <li><button onclick="scrollToModule('module6')">Your Circle</button></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Introduction -->
+        <section id="intro" class="module">
+            <h2>✨ Welcome to Your Transformation</h2>
+            
+            <div class="quote">
+                "The best protection any woman can have is courage." – Elizabeth Cady Stanton
+            </div>
+
+            <p>If you're a woman navigating career, relationships, and social media, you've likely encountered the subtle (or not-so-subtle) threats that modern society throws at us. From creepy DMs that start innocent but turn invasive, to dates that leave you questioning your safety, to men who don't respect boundaries – it's exhausting.</p>
+
+            <p>This isn't just another "stay safe" guide filled with fear. This is your toolkit for building an unbreakable foundation that naturally repels toxic people while attracting genuine connections.</p>
+
+            <h3>Key Stats for 2025</h3>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">1 in 3</span>
+                    <p>Women aged 18-35 receive inappropriate messages weekly on social media</p>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">25%</span>
+                    <p>Rise in catfishing incidents on dating apps since 2023</p>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">40%</span>
+                    <p>Of women in their 30s experience workplace boundary-crossing</p>
+                </div>
+            </div>
+
+            <h3>What This Course IS</h3>
+            <p>A step-by-step guide to building an unbreakable inner foundation, spotting red flags early, and protecting your peace without sacrificing joy or connections.</p>
+
+            <h3>What This Course Is NOT</h3>
+            <p>Radical feminism, victim-blaming, or fear-mongering. It's practical, evidence-based protection for real life.</p>
+
+            <div class="quote">
+                "Knowledge is power." – Francis Bacon
+            </div>
+
+            <h3>By the End, You'll Have</h3>
+            <ul>
+                <li>A mindset that repels toxicity automatically</li>
+                <li>Tools to filter out weirdos and predators before they get close</li>
+                <li>Confidence to walk away from bad dates or creepy interactions without second-guessing</li>
+            </ul>
+
+            <p><strong>Let's dive in. Your stronger self starts now.</strong></p>
+        </section>
+
+        <!-- Module 1: MINDSET -->
+        <section id="module1" class="module">
+            <h2>Module 1: Building Your Unbreakable Base – The Mindset Foundation</h2>
+
+            <p><strong>Why start here?</strong> Because no tool or strategy works if your inner voice is doubting you. This module focuses on shifting from "nice girl" syndrome to empowered woman mode.</p>
+
+            <h3>The Myth of "Be Nice Always"</h3>
+            <p>Society teaches women to prioritize politeness over safety. But "nice" often means ignoring gut feelings. Result? We end up in uncomfortable situations.</p>
+            <p><strong>Break it: Prioritize your well-being first.</strong></p>
+
+            <div class="quote">
+                "Self-respect is the root of discipline." – Abraham J. Heschel
+            </div>
+
+            <h3>How to Build Bulletproof Self-Esteem</h3>
+            <ul>
+                <li><strong>Step 1:</strong> Audit your self-talk. Track negative thoughts for a week (e.g., "I shouldn't be rude"). Replace with: "My safety comes first."</li>
+                <li><strong>Step 2:</strong> Surround yourself with positive influences – books like "The Gift of Fear" by Gavin de Becker.</li>
+                <li><strong>Step 3:</strong> Practice micro-boundaries daily (e.g., say no to small requests).</li>
+            </ul>
+
+            <h3>30 Affirmations to Repel Manipulation</h3>
+            <div class="affirmation-grid">
+                <div class="affirmation-card"><p>1. "I trust my intuition – it's my best protector."</p></div>
+                <div class="affirmation-card"><p>2. "I deserve relationships that add value, not drain it."</p></div>
+                <div class="affirmation-card"><p>3. "No is a complete sentence."</p></div>
+                <div class="affirmation-card"><p>4. "Creepy vibes? I walk away without explanation."</p></div>
+                <div class="affirmation-card"><p>5. "My time is precious – I don't waste it on weirdos."</p></div>
+                <div class="affirmation-card"><p>6. "I am worthy of respect in every interaction."</p></div>
+                <div class="affirmation-card"><p>7. "My boundaries are non-negotiable."</p></div>
+                <div class="affirmation-card"><p>8. "I choose safety over politeness every time."</p></div>
+                <div class="affirmation-card"><p>9. "Red flags are deal-breakers, not challenges."</p></div>
+                <div class="affirmation-card"><p>10. "I attract what I believe I deserve."</p></div>
+                <div class="affirmation-card"><p>11. "My gut feeling is more valuable than social approval."</p></div>
+                <div class="affirmation-card"><p>12. "I don't owe anyone my energy or attention."</p></div>
+                <div class="affirmation-card"><p>13. "Quality over quantity in all relationships."</p></div>
+                <div class="affirmation-card"><p>14. "I am the guardian of my own peace."</p></div>
+                <div class="affirmation-card"><p>15. "Discomfort is a signal, not something to ignore."</p></div>
+                <div class="affirmation-card"><p>16. "I speak up when something feels wrong."</p></div>
+                <div class="affirmation-card"><p>17. "My safety is more important than anyone's feelings."</p></div>
+                <div class="affirmation-card"><p>18. "I don't need to justify my decisions to anyone."</p></div>
+                <div class="affirmation-card"><p>19. "Blocking someone is self-care, not cruelty."</p></div>
+                <div class="affirmation-card"><p>20. "I am strong enough to walk away from toxicity."</p></div>
+                <div class="affirmation-card"><p>21. "My standards protect me from settling."</p></div>
+                <div class="affirmation-card"><p>22. "I choose people who celebrate, not tolerate me."</p></div>
+                <div class="affirmation-card"><p>23. "Manipulation has no place in my life."</p></div>
+                <div class="affirmation-card"><p>24. "I trust myself to make the right decisions."</p></div>
+                <div class="affirmation-card"><p>25. "My energy is valuable and I protect it fiercely."</p></div>
+                <div class="affirmation-card"><p>26. "I am nobody's backup plan or option."</p></div>
+                <div class="affirmation-card"><p>27. "I deserve transparency and honesty always."</p></div>
+                <div class="affirmation-card"><p>28. "I build walls around my peace, not prisons."</p></div>
+                <div class="affirmation-card"><p>29. "I am complete on my own – relationships are bonus."</p></div>
+                <div class="affirmation-card"><p>30. "I celebrate my strength and wisdom daily."</p></div>
+            </div>
+
+            <h3>Worksheet: "My Personal Red Line"</h3>
+            <div class="checklist">
+                <p><strong>Instructions:</strong> Fill this out now – revisit weekly.</p>
+                <div class="checklist-item">
+                    <input type="checkbox" id="red1">
+                    <label for="red1">Situation 1: _____________ | Red Flag: _____________ | My Response: _____________</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="red2">
+                    <label for="red2">Situation 2: _____________ | Red Flag: _____________ | My Response: _____________</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="red3">
+                    <label for="red3">Situation 3: _____________ | Red Flag: _____________ | My Response: _____________</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="red4">
+                    <label for="red4">Situation 4: _____________ | Red Flag: _____________ | My Response: _____________</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="red5">
+                    <label for="red5">Situation 5: _____________ | Red Flag: _____________ | My Response: _____________</label>
+                </div>
+            </div>
+
+            <h3>Recap</h3>
+            <p>Your mindset is the foundation. Without it, even the best radar fails.</p>
+            <p><strong>Action step:</strong> Read your affirmations daily for 7 days.</p>
+        </section>
+
+        <!-- Module 2: SOCIAL MEDIA -->
+        <section id="module2" class="module">
+            <h2>Module 2: The Predator Radar – Spotting Threats on Social Media</h2>
+
+            <p>Social media is a minefield in 2025 – from fake profiles to subtle grooming. This module gives you X-ray vision for safety.</p>
+
+            <h3>The 9 Types of Predators in 2025</h3>
+            <ol>
+                <li><strong>The Catfish:</strong> Uses fake photos and fabricated profiles to lure you. Often uses stock photos or stolen images from real people.</li>
+                <li><strong>The Love-Bomber:</strong> Overwhelms with over-the-top compliments and affection early on to create emotional dependency.</li>
+                <li><strong>The Scammer:</strong> Builds rapport then asks for money, gift cards, or personal financial information.</li>
+                <li><strong>The Stalker:</strong> Obsessively tracks your stories, location tags, and online activity. Shows up in places you've posted about.</li>
+                <li><strong>The Groomer:</strong> Slowly builds "friendship" over weeks or months to exploit later. Tests boundaries gradually.</li>
+                <li><strong>The Revenge Poster:</strong> Threatens to or actually shares private photos/messages after breakup or rejection.</li>
+                <li><strong>The Deepfake Creator:</strong> Uses AI to manipulate your images or videos, creating fake explicit content.</li>
+                <li><strong>The Group Recruiter:</strong> Tries to pull you into shady communities, MLM schemes, or dangerous groups.</li>
+                <li><strong>The Impersonator:</strong> Creates fake profiles posing as someone you know to gain your trust.</li>
+            </ol>
+
+            <h3>Red Flags on Different Platforms</h3>
+            <div class="red-flag">
+                <strong>Instagram:</strong> Unsolicited DMs starting with "Hey beautiful" from accounts with no mutual friends, generic bios, few followers.
+            </div>
+            <div class="red-flag">
+                <strong>TikTok:</strong> Comments that push you to move conversations to private chats, accounts that repeatedly view your content without following.
+            </div>
+            <div class="red-flag">
+                <strong>Tinder/Hinge/Bumble:</strong> Profiles with professional modeling photos but vague bios, rushing to get off the app quickly.
+            </div>
+            <div class="red-flag">
+                <strong>Facebook:</strong> Friend requests from people with few mutual connections, profiles with sparse post history.
+            </div>
+            <div class="red-flag">
+                <strong>LinkedIn:</strong> Connection requests from people not in your industry, profiles with stock photos.
+            </div>
+
+            <h3>How to Do Reverse Image Search in 20 Seconds</h3>
+            <div class="script-box">
+                <p><strong>Desktop Method:</strong></p>
+                <ol>
+                    <li>Right-click on the profile picture</li>
+                    <li>Select "Search Image with Google" or "Search Image with Google Lens"</li>
+                    <li>Review results for multiple uses, stock photos, or different names</li>
+                </ol>
+                <p><strong>Mobile Method:</strong></p>
+                <ol>
+                    <li>Screenshot the profile picture</li>
+                    <li>Open Google app or browser</li>
+                    <li>Click the camera icon in search bar</li>
+                    <li>Upload the screenshot</li>
+                    <li>Check if image appears under multiple identities</li>
+                </ol>
+                <p><strong>Tools to Use:</strong> Google Lens, TinEye.com, images.google.com</p>
+                <p><strong>Pro Tip:</strong> If the same photo matches 5+ different names or appears on modeling sites, it's stolen. Block immediately.</p>
+            </div>
+
+            <h3>More Critical Red Flags</h3>
+            <div class="red-flag">Asks for nudes, explicit photos, or intimate videos within first few conversations</div>
+            <div class="red-flag">Tells inconsistent stories (job changes mid-chat, age doesn't match photos, location conflicts)</div>
+            <div class="red-flag">Pushes hard for video calls but camera is always "broken" or has excuses</div>
+            <div class="red-flag">Profile created very recently (within last month) with minimal content or followers</div>
+            <div class="red-flag">Uses overly generic or copy-paste style messages that could be sent to anyone</div>
+            <div class="red-flag">Gets defensive, angry, or manipulative when you ask basic verification questions</div>
+            <div class="red-flag">Love bombs with excessive compliments despite barely knowing you</div>
+            <div class="red-flag">Asks for money, gift cards, or financial help with sob stories</div>
+
+            <h3>Checklist: "Is This Profile Safe?"</h3>
+            <div class="checklist">
+                <p><strong>Complete this for ANY new online connection:</strong></p>
+                <div class="checklist-item">
+                    <input type="checkbox" id="profile1">
+                    <label for="profile1">Has mutual friends or connections I can verify</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="profile2">
+                    <label for="profile2">Photos appear authentic (reverse search passed)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="profile3">
+                    <label for="profile3">Profile created over 6 months ago with consistent activity</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="profile4">
+                    <label for="profile4">Bio matches photos and seems genuine</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="profile5">
+                    <label for="profile5">Reasonable follower/following ratio</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="profile6">
+                    <label for="profile6">Tagged in photos with real people (real social connections)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="profile7">
+                    <label for="profile7">No immediate requests for personal info</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="profile8">
+                    <label for="profile8">Communication feels natural, not scripted</label>
+                </div>
+                <p><strong>Scoring:</strong> 6-8 checks = Green (Safe to proceed) | 3-5 checks = Yellow (Proceed carefully) | 0-2 checks = Red (High risk - avoid or block)</p>
+            </div>
+
+            <h3>Case Study: "The DM That Started Nice"</h3>
+            <div class="case-study">
+                <h4>Real Example (Anonymized)</h4>
+                <p><strong>Day 1:</strong> "Hey! I saw your post about hiking. I love that trail too! Where's your favorite spot?"</p>
+                <p><em>Analysis: Seems innocent. Common interest opener.</em></p>
+                
+                <p><strong>Day 3:</strong> "You seem really cool. Most girls on here are so fake. You're different."</p>
+                <p><em>Analysis: RED FLAG - Negging other women to make you feel special. Classic manipulation.</em></p>
+                
+                <p><strong>Day 5:</strong> "I feel like I've known you forever. Do you believe in soulmates? I think we might have a real connection here."</p>
+                <p><em>Analysis: RED FLAG - Love bombing after only a few messages. Way too intense too fast.</em></p>
+                
+                <p><strong>Day 7:</strong> "Can you send me a pic? Just want to make sure you're real. Maybe something more personal?"</p>
+                <p><em>Analysis: RED FLAG - Asking for photos inappropriately. Testing boundaries.</em></p>
+                
+                <p><strong>What to Do:</strong> Block immediately at the first major red flag (Day 3). Do not engage further or explain. Trust your instincts.</p>
+            </div>
+
+            <h3>Privacy Settings Guide for Every Platform</h3>
+            <div class="script-box">
+                <p><strong>Instagram:</strong></p>
+                <ul>
+                    <li>Set account to Private</li>
+                    <li>Turn off "Show Activity Status"</li>
+                    <li>Disable location tags on all posts</li>
+                    <li>Hide story viewers from specific people</li>
+                    <li>Review and remove followers regularly</li>
+                </ul>
+                
+                <p><strong>TikTok:</strong></p>
+                <ul>
+                    <li>Enable comment filters for offensive words</li>
+                    <li>Set "Who can send you direct messages" to Friends only</li>
+                    <li>Turn off location services in phone settings</li>
+                    <li>Set "Who can view your liked videos" to Only me</li>
+                </ul>
+                
+                <p><strong>Facebook:</strong></p>
+                <ul>
+                    <li>Limit profile visibility to Friends only</li>
+                    <li>Review tagged posts before they appear on timeline</li>
+                    <li>Turn off location tracking</li>
+                    <li>Set "Who can look you up using email/phone" to Friends only</li>
+                </ul>
+                
+                <p><strong>All Platforms:</strong></p>
+                <ul>
+                    <li>Audit settings monthly - platforms change privacy defaults</li>
+                    <li>Remove location from photo metadata before posting</li>
+                    <li>Use different profile photos across platforms</li>
+                    <li>Never share: full name, address, workplace details, schedule</li>
+                </ul>
+            </div>
+
+        <!-- Module 3: MODERN DATING -->
+        <section id="module3" class="module">
+            <h2>Module 3: Modern Dating – Filter Out the Bad Before It Starts</h2>
+
+            <p>Dating apps are convenient but risky. Learn to spot creeps in messages and on dates before you invest time or emotions.</p>
+
+            <h3>The 15 Most Common Creepy Messages (With Responses)</h3>
+            
+            <div class="script-box">
+                <p><strong>1. "You're too pretty to be single"</strong> (Negging - backhanded compliment)</p>
+                <p><em>Your Response:</em> "Thanks, but bye." Then unmatch. Don't explain.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>2. "Send me a pic"</strong> (Too soon, boundary testing)</p>
+                <p><em>Your Response:</em> "I don't send photos to strangers." Block if they persist.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>3. "What's your address?"</strong> (Invasive, safety concern)</p>
+                <p><em>Your Response:</em> "I don't share personal information." Unmatch immediately.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>4. "You're not like other girls"</strong> (Red flag comparison)</p>
+                <p><em>Your Response:</em> Recognize the manipulation. Simply stop responding.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>5. "Why are you even on here?"</strong> (Judgmental, neg)</p>
+                <p><em>Your Response:</em> "Same reason as you - meeting people." Then evaluate if worth continuing.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>6. Immediate sexual comments or innuendos</strong></p>
+                <p><em>Your Response:</em> Block immediately. No explanation needed. This person doesn't respect you.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>7. "You look like you'd be wild/freaky"</strong> (Sexualizing)</p>
+                <p><em>Your Response:</em> Unmatch without reply. They're showing you who they are.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>8. "Can I have your number right away?"</strong> (Rushing intimacy)</p>
+                <p><em>Your Response:</em> "I prefer to chat here first to get to know you."</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>9. "You're lucky I matched with you"</strong> (Arrogance, manipulation)</p>
+                <p><em>Your Response:</em> "Actually, you're the lucky one." Unmatch. You deserve respect.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>10. Constant "what are you wearing?" questions</strong></p>
+                <p><em>Your Response:</em> Block without hesitation. This is sexual harassment.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>11. "You seem high maintenance"</strong> (Neg to lower standards)</p>
+                <p><em>Your Response:</em> "I have standards. Bye." Your standards protect you.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>12. "I bet I could change your mind about..."</strong> (Disrespects boundaries)</p>
+                <p><em>Your Response:</em> "I don't need changing." End the conversation.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>13. Asking about income/job details immediately</strong></p>
+                <p><em>Your Response:</em> "That's personal. Let's chat about interests first." If they push, unmatch.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>14. "Why haven't you replied faster?"</strong> (Controlling, entitled)</p>
+                <p><em>Your Response:</em> Major red flag. Block. This shows controlling behavior early.</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>15. "I'm looking for something real right now"</strong> (Too intense too soon)</p>
+                <p><em>Your Response:</em> Proceed with extreme caution. Watch for love bombing patterns.</p>
+            </div>
+
+            <h3>How to Detect Love Bombing</h3>
+            <div class="example-box">
+                <p><strong>What it looks like:</strong> Overwhelming affection in first few conversations - "You're my soulmate," "I've never felt this way," "You're perfect," constant texting, intense future planning after 2 days.</p>
+                <p><strong>Why it's dangerous:</strong> Creates artificial intimacy and emotional dependency quickly. Once you're "hooked," the person often becomes controlling or abusive.</p>
+                <p><strong>What to do:</strong> Slow down. If someone is coming on extremely strong very fast, that's manipulation, not genuine connection.</p>
+            </div>
+
+            <h3>Negging Explained</h3>
+            <div class="example-box">
+                <p><strong>What it is:</strong> Backhanded compliments designed to undermine your confidence so you seek their approval.</p>
+                <p><strong>Examples:</strong> "You're cute for a [insult]," "You'd be really pretty if you [changed something]," "Most girls like you are [negative trait], but you seem different."</p>
+                <p><strong>Response:</strong> Block immediately. This is emotional manipulation 101.</p>
+            </div>
+
+            <h3>Future Faking</h3>
+            <div class="example-box">
+                <p><strong>What it is:</strong> Making big promises and plans too soon - "We'll travel the world together," "I can see us married," "I'm going to treat you like a queen."</p>
+                <p><strong>Red flag:</strong> No actions follow the words. It's all talk designed to hook you emotionally.</p>
+                <p><strong>What to watch for:</strong> Does their behavior match their promises? If not, you're being manipulated.</p>
+            </div>
+
+            <h3>Exact Script for a Safe First Date</h3>
+            <div class="script-box">
+                <p><strong>Location:</strong> Public place - café, restaurant, museum. Daytime is safest for first meeting.</p>
+                <p><strong>Time Limit:</strong> Set 1 hour maximum initially. "I have plans at [time]."</p>
+                <p><strong>Transportation:</strong> Drive yourself or use rideshare. NEVER let them pick you up from home.</p>
+                <p><strong>Safety Buddy:</strong> Text a friend: "Meeting [name] at [location] at [time]. Will check in by [time]."</p>
+                <p><strong>Share Location:</strong> Use Find My Friends or similar app with trusted contact.</p>
+                <p><strong>Exit Strategy:</strong> Have a pre-planned excuse ready: "I have a call I need to take" or "My friend needs me."</p>
+                <p><strong>Drink Safety:</strong> Order your own drink directly from server. Never leave it unattended.</p>
+            </div>
+
+            <h3>"The 3-Date Rule"</h3>
+            <ul>
+                <li><strong>Date 1 - Vibe Check:</strong> Basic chemistry, conversation flow, respect level. Do they listen? Make you comfortable? Respect your time and boundaries?</li>
+                <li><strong>Date 2 - Dig Deeper:</strong> Values, lifestyle compatibility, future goals. How do they treat service staff? Do they ask about your life genuinely?</li>
+                <li><strong>Date 3 - Decision Point:</strong> Move forward or move on. Trust your gut. Red flags don't disappear - they get worse.</li>
+            </ul>
+            <p><strong>Critical Rule:</strong> Never ignore early flags hoping they'll change. They won't.</p>
+
+            <h3>Real Dating Examples (Anonymized)</h3>
+            
+            <div class="case-study">
+                <h4>Example 1: Message Chain Gone Wrong</h4>
+                <p><strong>Message 1:</strong> "Hey! Your profile caught my eye. I love hiking too!"</p>
+                <p><strong>Message 3:</strong> "So when can we meet? Tonight?"</p>
+                <p><strong>Message 5:</strong> "Come on, don't be boring. Let's grab drinks at my place."</p>
+                <p><em>Analysis:</em> Rushing to meet, suggesting private location, pressuring. All red flags. Block.</p>
+            </div>
+            
+            <div class="case-study">
+                <h4>Example 2: Date Exit Strategy Success</h4>
+                <p><strong>Situation:</strong> Date insisted on changing location from café to his apartment.</p>
+                <p><strong>Her Response:</strong> "I'm not comfortable with that. I'm going to head out now."</p>
+                <p><strong>His Reaction:</strong> Got angry, called her names.</p>
+                <p><em>Analysis:</em> She dodged a dangerous situation by trusting her instincts and having an exit plan. His reaction confirmed he wasn't safe.</p>
+            </div>
+            
+            <div class="case-study">
+                <h4>Example 3: Love Bombing Spotted</h4>
+                <p><strong>After 2 conversations:</strong> "I've never met anyone like you. I think you might be the one. Can't wait to introduce you to my family."</p>
+                <p><em>Analysis:</em> Way too intense, too fast. She slowed communication, watched for other red flags, ultimately discovered he was doing this with multiple women simultaneously.</p>
+            </div>
+            
+            <div class="case-study">
+                <h4>Example 4: Success Story</h4>
+                <p><strong>Green Flags:</strong> Consistent communication, respected her timeline, suggested public first dates, asked thoughtful questions, actions matched words, introduced friends naturally after a month.</p>
+                <p><em>Analysis:</em> Taking it slow allowed her to see his true character. Six months later, still healthy and respectful.</p>
+            </div>
+
+            <h3>Post-Date Checklist</h3>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <input type="checkbox" id="date1">
+                    <label for="date1">Did he respect my boundaries throughout the date?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="date2">
+                    <label for="date2">Was he present and attentive (not on phone constantly)?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="date3">
+                    <label for="date3">Did he ask appropriate, respectful questions?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="date4">
+                    <label for="date4">Did I feel comfortable and safe the entire time?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="date5">
+                    <label for="date5">Were there any red flags I noticed but ignored?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="date6">
+                    <label for="date6">Did his actions match what he said in messages?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="date7">
+                    <label for="date7">How did he treat service staff/others around us?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="date8">
+                    <label for="date8">Did he pressure me for physical contact I wasn't ready for?</label>
+                </div>
+            </div>
+
+            <h3>Digital Dating Safety Tools</h3>
+            <ul>
+                <li><strong>Bumble:</strong> Has video chat feature, photo verification, and ability to share date plans with friends</li>
+                <li><strong>Background Check Services:</strong> BeenVerified, TruthFinder (use before meeting in person)</li>
+                <li><strong>Reverse Phone Lookup:</strong> Verify phone numbers match the person's identity</li>
+                <li><strong>Google Voice:</strong> Get a free secondary number for dating apps - never give out real number initially</li>
+            </ul>
+
+            <h3>Common Mistakes to Avoid</h3>
+            <div class="red-flag">Sharing too much personal information before meeting (address, workplace, daily routine)</div>
+            <div class="red-flag">Ignoring gut feelings because "he seems nice" in messages</div>
+            <div class="red-flag">Agreeing to go to second location on first date</div>
+            <div class="red-flag">Drinking too much and losing awareness of surroundings</div>
+            <div class="red-flag">Not telling anyone where you're going or who you're with</div>
+            <div class="red-flag">Making excuses for red flag behavior early on</div>
+            <div class="red-flag">Feeling obligated to continue a date when uncomfortable</div>
+
+        <!-- Module 4: BOUNDARIES -->
+        <section id="module4" class="module">
+            <h2>Module 4: Dealing with Weirdos and Creepy Talkers – Cut the Cord Cleanly</h2>
+
+            <p>Not all threats come from strangers online – friends, coworkers, and acquaintances can cross lines too. Here's how to handle them.</p>
+
+            <h3>The "Friend" Who Crosses Boundaries</h3>
+            <div class="example-box">
+                <p><strong>Pattern:</strong> Starts with innocent compliments, escalates to possessive behavior. Texts constantly, shows up unannounced, gets jealous of your other friends or partners, makes you feel guilty for having a life outside of them.</p>
+                <p><strong>Why it's dangerous:</strong> Blurs the line between friendship and obsession. Can escalate to stalking.</p>
+                <p><strong>Signs:</strong> "Why didn't you text me back immediately?" "Who were you with?" "I thought I was your best friend?" Heavy guilt-tripping.</p>
+            </div>
+
+            <h3>The Coworker Who "Jokes" Too Much</h3>
+            <div class="example-box">
+                <p><strong>Pattern:</strong> Inappropriate comments disguised as humor. "Just kidding!" when you express discomfort. Sexual innuendos, comments about your appearance, invasion of personal space.</p>
+                <p><strong>How to handle:</strong></p>
+                <ol>
+                    <li>Document every incident - date, time, what was said, who witnessed it</li>
+                    <li>First time: "That comment makes me uncomfortable. Please don't say things like that."</li>
+                    <li>If continues: Speak to your supervisor or HR immediately</li>
+                    <li>Use clear language in documentation: "On [date], [name] made sexual comments about my appearance"</li>
+                    <li>Follow your company's reporting procedures to the letter</li>
+                </ol>
+            </div>
+
+            <h3>How to Block and Report Without Guilt</h3>
+            <p><strong>Remember:</strong> Blocking is self-care, not rudeness. You don't owe anyone access to you.</p>
+            
+            <div class="script-box">
+                <p><strong>Instagram:</strong></p>
+                <ul>
+                    <li>Go to their profile → Three dots → Block</li>
+                    <li>Report if they've violated guidelines</li>
+                    <li>Use "Restrict" feature if you want them unaware they're blocked</li>
+                </ul>
+                
+                <p><strong>WhatsApp:</strong></p>
+                <ul>
+                    <li>Open chat → Name → Scroll down → Block</li>
+                    <li>They won't see your "last seen" or online status</li>
+                    <li>Their messages won't come through</li>
+                </ul>
+                
+                <p><strong>Phone:</strong></p>
+                <ul>
+                    <li>Go to recent calls → Info icon → Block this Caller</li>
+                    <li>Or Settings → Phone → Blocked Contacts → Add</li>
+                    <li>Delete their contact info completely</li>
+                </ul>
+            </div>
+
+            <h3>Scripts for Voice and Text to Cut Contact</h3>
+            
+            <h4>Situation 1: Creepy DM</h4>
+            <div class="script-box">
+                <p><strong>Text Script:</strong> "I'm not interested in continuing this conversation. Please don't contact me again."</p>
+                <p><strong>Then:</strong> Block immediately. Do not wait for a response. Do not engage further.</p>
+            </div>
+
+            <h4>Situation 2: Persistent "Friend"</h4>
+            <div class="script-box">
+                <p><strong>Text Script:</strong> "I value our friendship, but I need space right now. Please respect that and stop contacting me for a while."</p>
+                <p><strong>Voice Script:</strong> "I need to be direct with you. Your constant messaging and showing up unannounced crosses my boundaries. I need you to respect my space."</p>
+                <p><strong>If they guilt-trip:</strong> "I understand you're upset, but my boundary stands. I need you to respect it."</p>
+            </div>
+
+            <h4>Situation 3: Ex Who Won't Stop</h4>
+            <div class="script-box">
+                <p><strong>Text Script:</strong> "Our relationship is over. Do not contact me again. Any further contact will be considered harassment and I will take appropriate action."</p>
+                <p><strong>Then:</strong> Block on every platform - phone, social media, email, everything.</p>
+                <p><strong>Save all messages as evidence.</strong> If they continue through new numbers/accounts, document everything and file a police report.</p>
+            </div>
+
+            <h4>Situation 4: Inappropriate Coworker</h4>
+            <div class="script-box">
+                <p><strong>In Person (firm, professional tone):</strong> "That comment is inappropriate. Don't speak to me that way."</p>
+                <p><strong>Follow-up Email to HR:</strong> "I'm writing to report inappropriate behavior by [name]. On [date and time], they [specific behavior/words]. I told them this made me uncomfortable. This is the [first/second/third] incident I'm reporting."</p>
+                <p><strong>Do not handle through text/personal channels.</strong> Keep everything professional and documented.</p>
+            </div>
+
+            <h4>Situation 5: Pushy Date</h4>
+            <div class="script-box">
+                <p><strong>Text Script:</strong> "I don't think we're compatible. I wish you the best."</p>
+                <p><strong>No explanation needed.</strong> You don't owe them your reasons.</p>
+                <p><strong>If they push for reasons:</strong> Don't respond. Block.</p>
+                <p><strong>If they get angry/mean:</strong> Screenshot, block, and report if threatening.</p>
+            </div>
+
+            <h4>Situation 6: Family Member Who Doesn't Respect Boundaries</h4>
+            <div class="script-box">
+                <p><strong>In Person:</strong> "I love you, but I need you to respect my boundaries. When you [specific behavior - e.g., 'show up unannounced' or 'criticize my choices'], it makes me uncomfortable and damages our relationship."</p>
+                <p><strong>Text:</strong> "I've set a boundary about [specific issue]. I need you to honor it. If you can't, I'll need to limit our contact."</p>
+                <p><strong>If they violate repeatedly:</strong> "I've asked you multiple times to respect my boundary. Since you're not, I'm going to take a break from contact for [timeframe]."</p>
+            </div>
+
+            <h4>Situation 7: Someone Who Shows Up Unannounced</h4>
+            <div class="script-box">
+                <p><strong>At the Door:</strong> "This isn't a good time. Please call before coming over in the future."</p>
+                <p><strong>Do not let them in.</strong> Stand firm even if they seem hurt or pushy.</p>
+                <p><strong>If they show up again:</strong> Don't answer the door. Text: "I asked you to call first. Since you didn't respect that, I'm not available."</p>
+                <p><strong>If it becomes stalking:</strong> Document dates/times and file a police report.</p>
+            </div>
+
+            <h4>Situation 8: Online Stalker</h4>
+            <div class="script-box">
+                <p><strong>Do not respond at all.</strong> Any response encourages them.</p>
+                <p><strong>Actions:</strong> Block on all platforms, report to platform immediately, document everything with screenshots.</p>
+                <p><strong>If they create new accounts:</strong> Continue blocking, do not engage. Each new account is more evidence.</p>
+                <p><strong>If behavior escalates or feels dangerous:</strong> File police report immediately. Bring all documentation.</p>
+            </div>
+
+            <h3>Aftermath: What If They React Badly?</h3>
+            <ul>
+                <li><strong>Document everything:</strong> Screenshots, recordings (where legal), dates, times, witnesses</li>
+                <li><strong>Do not engage:</strong> Angry responses, explanations, or arguments give them ammunition. Silence is power.</li>
+                <li><strong>Tell trusted people:</strong> Friends, family, or coworkers need to know in case the person contacts them</li>
+                <li><strong>Consider a restraining order:</strong> If behavior escalates to harassment, stalking, or threats</li>
+                <li><strong>Trust your safety instincts:</strong> If you feel unsafe, take it seriously. File a police report.</li>
+                <li><strong>Therapy support:</strong> A professional can help you process manipulation and rebuild boundaries</li>
+            </ul>
+
+        <!-- Module 5: SECURITY -->
+        <section id="module5" class="module">
+            <h2>Module 5: Physical and Digital Security – Your 2025 Toolkit</h2>
+
+            <p>Beyond mindset and scripts – here are practical defenses for real-world threats.</p>
+
+            <h3>Share Location Only with Trusted Contacts</h3>
+            <p>Location sharing can be lifesaving with the right people, dangerous with the wrong ones.</p>
+            <ul>
+                <li><strong>Review who has access monthly</strong> - Remove anyone you no longer trust completely</li>
+                <li><strong>Turn off when not needed</strong> - Only activate for specific situations (dates, travel)</li>
+                <li><strong>Never share with:</strong> New dates, casual acquaintances, online-only friends</li>
+                <li><strong>Use app-specific sharing:</strong> Apps like Find My Friends allow temporary sharing that auto-expires</li>
+                <li><strong>Turn off default location:</strong> Most apps track you by default - disable in settings</li>
+            </ul>
+
+            <h3>Mandatory Safety Apps for 2025</h3>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h4>Noonlight</h4>
+                    <p>Emergency button app that alerts authorities with your exact location. Hold button while in unsafe situation, release when safe. If you don't enter PIN, emergency services are dispatched automatically.</p>
+                    <p><strong>Best for:</strong> Dates, walking alone, Uber rides</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Circle of 6</h4>
+                    <p>Discreet help from 6 trusted contacts with pre-set messages. Send your location and "come get me" alerts with two taps.</p>
+                    <p><strong>Best for:</strong> Campus, parties, uncomfortable situations</p>
+                </div>
+                <div class="stat-card">
+                    <h4>bSafe</h4>
+                    <p>Live GPS tracking for trusted contacts, fake call feature to escape situations, alarm that alerts your network. Can live-stream video to your safety network.</p>
+                    <p><strong>Best for:</strong> Comprehensive personal safety</p>
+                </div>
+            </div>
+
+            <h3>What If Someone Has Your Address</h3>
+            <p>If you feel unsafe because someone knows where you live:</p>
+            <ol>
+                <li><strong>Change locks immediately</strong> - Even if they don't have a key, do it for peace of mind</li>
+                <li><strong>Alert neighbors and building management</strong> - Give them photo and description, ask them not to give out info about you</li>
+                <li><strong>File a police report</strong> - Creates paper trail if situation escalates</li>
+                <li><strong>Install security:</strong> Doorbell camera (Ring, Nest), window/door sensors, motion lights</li>
+                <li><strong>Vary your routine</strong> - Don't be predictable with times you leave/return</li>
+                <li><strong>Park in different spots</strong> - If they're watching, make it harder to track</li>
+                <li><strong>Mail hold or PO box</strong> - Prevent them from monitoring your mail</li>
+                <li><strong>Consider temporary relocation</strong> - Stay with family/friends if you feel seriously threatened</li>
+                <li><strong>Restraining order</strong> - If they've made threats or shown up, get legal protection</li>
+            </ol>
+
+            <h3>Deepfakes and Image Protection</h3>
+            <p>AI-generated fake images are a growing threat in 2025:</p>
+            <ul>
+                <li><strong>Watermark personal photos</strong> - Use apps to add subtle watermarks before sharing anywhere</li>
+                <li><strong>Reverse image search regularly</strong> - Monthly check to see if your photos are being misused</li>
+                <li><strong>Report deepfakes immediately</strong> - All major platforms have reporting mechanisms</li>
+                <li><strong>Document everything</strong> - Screenshots, URLs, dates for potential legal action</li>
+                <li><strong>Limit high-resolution photos</strong> - Lower quality makes deepfakes harder to create convincingly</li>
+                <li><strong>Use different photos across platforms</strong> - Makes it harder to scrape comprehensive image sets</li>
+                <li><strong>Legal action:</strong> Many jurisdictions now have laws against non-consensual deepfakes</li>
+            </ul>
+
+            <h3>Digital Emergency Kit Checklist</h3>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <input type="checkbox" id="security1">
+                    <label for="security1">Backup contacts list stored offline (written down, stored securely)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="security2">
+                    <label for="security2">Password manager installed (LastPass, 1Password, Bitwarden) and updated</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="security3">
+                    <label for="security3">Emergency numbers saved: Local police, poison control, hospital, crisis hotlines</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="security4">
+                    <label for="security4">Two-factor authentication enabled on all important accounts</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="security5">
+                    <label for="security5">VPN subscription active (NordVPN, ExpressVPN, ProtonVPN)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="security6">
+                    <label for="security6">Secondary email created specifically for dating apps and online shopping</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="security7">
+                    <label for="security7">Important documents backed up to secure cloud (encrypted) and physical location</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="security8">
+                    <label for="security8">Phone has passcode/biometric lock enabled</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="security9">
+                    <label for="security9">Find My Phone feature enabled and tested</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="security10">
+                    <label for="security10">Emergency ICE (In Case of Emergency) contact set in phone</label>
+                </div>
+            </div>
+
+            <h3>Physical Safety Tips</h3>
+            <div class="example-box">
+                <p><strong>Walking Alone:</strong></p>
+                <ul>
+                    <li>Walk with purpose - head up, confident stride, aware of surroundings</li>
+                    <li>Avoid distractions - no headphones, minimal phone use</li>
+                    <li>Keys between fingers - Can be used as improvised weapon if needed</li>
+                    <li>Trust your gut - If a street feels wrong, take a different route</li>
+                    <li>Well-lit, populated areas - Always choose the safer path over shorter one</li>
+                    <li>Share your ETA - Text someone when you leave and when you arrive</li>
+                </ul>
+                
+                <p><strong>Public Transport:</strong></p>
+                <ul>
+                    <li>Sit near driver or conductor on buses/trains</li>
+                    <li>Stay alert - No sleeping, minimal phone scrolling</li>
+                    <li>Trust your gut - If someone makes you uncomfortable, move</li>
+                    <li>Have exit strategy - Know which stop is yours, stay near doors</li>
+                    <li>Ride-shares: Check license plate, driver photo, share trip with friend</li>
+                </ul>
+                
+                <p><strong>Parking Safety:</strong></p>
+                <ul>
+                    <li>Park in well-lit, visible areas near security cameras if possible</li>
+                    <li>Check back seat before entering car every single time</li>
+                    <li>Keys ready before reaching car - Don't fumble in parking lot</li>
+                    <li>Lock doors immediately after entering</li>
+                    <li>If someone approaches while you're getting in, drive away first, assess second</li>
+                </ul>
+                
+                <p><strong>Drink Safety:</strong></p>
+                <ul>
+                    <li>Never leave drinks unattended - even to use restroom</li>
+                    <li>Order your own directly from bartender/server</li>
+                    <li>Watch your drink being made</li>
+                    <li>If you left it unattended, get a new one</li>
+                    <li>Use drink covers/coasters designed to detect common drugs</li>
+                    <li>Buddy system - Watch each other's drinks</li>
+                </ul>
+            </div>
+
+            <h3>Online Anonymity Best Practices</h3>
+            <ul>
+                <li><strong>Use VPN for all online activity</strong> - Masks your IP address and location</li>
+                <li><strong>Secondary emails:</strong> One for banking, one for shopping, one for dating, one for social media</li>
+                <li><strong>Google Voice number</strong> - Free secondary number for giving out before you trust someone</li>
+                <li><strong>Avoid using real name</strong> - Use variations or nicknames until trust is established</li>
+                <li><strong>Disable location tags</strong> - Turn off GPS data in photo settings before posting</li>
+                <li><strong>Search yourself regularly</strong> - Google your name, phone, email to see what's public</li>
+                <li><strong>Use different usernames</strong> - Don't use same handle across all platforms</li>
+                <li><strong>Opt out of people search sites</strong> - Spokeo, Whitepages, BeenVerified - request removal</li>
+            </ul>
+
+            <h3>Common Scams in 2025</h3>
+            <div class="red-flag">
+                <strong>Romance Scams:</strong> Build months-long "relationship" online, then emergency situation requires money. Never send money to someone you haven't met in person multiple times.
+            </div>
+            <div class="red-flag">
+                <strong>Phishing Messages:</strong> Texts/emails pretending to be from banks, apps, or services asking you to click links or verify account info. Always go directly to official website/app.
+            </div>
+            <div class="red-flag">
+                <strong>Investment "Opportunities":</strong> Online connection offers insider trading tips, cryptocurrency opportunities, or MLM schemes. If it sounds too good to be true, it is.
+            </div>
+            <div class="red-flag">
+                <strong>Fake Emergency Situations:</strong> Someone claims to be stranded, sick, arrested, etc. and needs immediate wire transfer. Verify through other channels before sending anything.
+            </div>
+
+            <h3>Know Your Legal Rights</h3>
+            <div class="script-box">
+                <p><strong>Cyberstalking Laws:</strong> Most jurisdictions now have laws against online harassment and stalking. Research your local protections at your state attorney general's website.</p>
+                
+                <p><strong>Restraining Orders:</strong> Available for harassment, stalking, or credible threats. Document everything and bring to court. Usually free to file.</p>
+                
+                <p><strong>Revenge Porn Laws:</strong> Illegal in most places to share intimate images without consent. Report to platform immediately and consider legal action.</p>
+                
+                <p><strong>Document Everything:</strong> For any potential legal action, you need: screenshots with dates, URLs, witness statements, police report numbers, any communication records.</p>
+                
+                <p><strong>When to Call Police:</strong> Threats of violence, stalking behavior, showing up at your home/work, any fear for your physical safety. Don't wait until it escalates.</p>
+            </div>
+
+        <!-- Module 6: YOUR CIRCLE -->
+        <section id="module6" class="module">
+            <h2>Module 6: Rebuilding Your Circle – Surround Yourself with Quality</h2>
+
+            <p>Protection isn't isolation – it's curating connections that uplift, support, and respect you.</p>
+
+            <h3>How to Talk Boundaries Without Drama</h3>
+            
+            <div class="script-box">
+                <p><strong>With Family:</strong></p>
+                <p>"I appreciate your concern, but this is my decision and I need you to respect it. I'm not asking for your approval, I'm informing you of my boundary."</p>
+                <p><em>If they push:</em> "I understand this is hard for you, but my decision is final. Let's talk about something else."</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>With Friends:</strong></p>
+                <p>"I value our friendship, but I need you to understand this boundary is important to me. When you [specific behavior], it affects me negatively."</p>
+                <p><em>If they don't respect it:</em> "I've communicated my boundary clearly. If you can't respect it, I'll need to reconsider this friendship."</p>
+            </div>
+            
+            <div class="script-box">
+                <p><strong>With Partners:</strong></p>
+                <p>"For our relationship to work, I need [specific boundary - e.g., 'alone time twice a week' or 'no checking my phone']. Can you commit to respecting that?"</p>
+                <p><em>If they violate it:</em> "We discussed this boundary. You agreed to it. If you can't maintain it, we have a bigger problem to address."</p>
+            </div>
+
+            <h3>How to Detect Toxic Relationships (Including Friends)</h3>
+            <div class="red-flag">Constant negativity and complaining without ever taking action to improve their situation</div>
+            <div class="red-flag">Boundary-pushing despite clear, repeated communication</div>
+            <div class="red-flag">One-sided support – they take endlessly but are never there when you need them</div>
+            <div class="red-flag">Drama and chaos follow them everywhere – there's always a crisis</div>
+            <div class="red-flag">Jealousy of your success, happiness, or other relationships</div>
+            <div class="red-flag">Gossiping about others to you (guarantee they gossip about you to others)</div>
+            <div class="red-flag">Making you feel guilty for practicing self-care or spending time on yourself</div>
+            <div class="red-flag">Everything is always about them – they monopolize every conversation</div>
+            <div class="red-flag">They violate your trust or share your private information</div>
+            <div class="red-flag">You feel drained, anxious, or bad about yourself after spending time with them</div>
+
+            <h3>How to Attract Quality Men (Not Just Avoid Bad Ones)</h3>
+            <p>Shifting from defensive to intentional - here's how to draw in genuine connections:</p>
+            
+            <ul>
+                <li><strong>Be clear about your values</strong> - When you know what you stand for and communicate it, you attract people with aligned values</li>
+                <li><strong>Build your own fulfilling life first</strong> - Hobbies, career, friendships. A full life attracts healthy partners, neediness attracts toxic ones</li>
+                <li><strong>Don't settle out of loneliness</strong> - Being single is better than being with the wrong person. Period.</li>
+                <li><strong>Show up as your authentic self</strong> - Pretending to be someone else attracts people who like that fake version, not the real you</li>
+                <li><strong>Recognize green flags:</strong> Consistency (actions match words), emotional intelligence, respect for boundaries, ability to communicate about problems, treats others well not just you</li>
+                <li><strong>Have standards and maintain them</strong> - Your standards filter out low-effort people and signal your self-respect</li>
+                <li><strong>Be the partner you want to attract</strong> - Want someone emotionally mature? Work on your own emotional maturity</li>
+            </ul>
+
+            <h3>21-Day "Standards Diary" Exercise</h3>
+            <div class="checklist">
+                <p><strong>Week 1: Foundation Building</strong></p>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary1">
+                    <label for="diary1">Day 1: List 5 non-negotiables in relationships (e.g., honesty, respect, emotional availability)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary2">
+                    <label for="diary2">Day 2: Reflect on past red flags you ignored - why did you ignore them?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary3">
+                    <label for="diary3">Day 3: Write about a time you compromised your boundaries - what was the outcome?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary4">
+                    <label for="diary4">Day 4: List 5 qualities you bring to relationships - own your value</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary5">
+                    <label for="diary5">Day 5: Define what respect looks like to you in specific, observable behaviors</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary6">
+                    <label for="diary6">Day 6: Identify one toxic pattern you're ready to break (e.g., over-explaining, people-pleasing)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary7">
+                    <label for="diary7">Day 7: Review week - what insights surprised you? Celebrate your self-awareness</label>
+                </div>
+
+                <p><strong>Week 2: Taking Action</strong></p>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary8">
+                    <label for="diary8">Day 8: Practice saying "no" to something small today - notice how it feels</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary9">
+                    <label for="diary9">Day 9: Audit current relationships - who adds value vs. who drains you?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary10">
+                    <label for="diary10">Day 10: Write a letter to your younger self about boundaries you wish you'd had</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary11">
+                    <label for="diary11">Day 11: Identify one relationship that needs boundaries set - what's the specific boundary?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary12">
+                    <label for="diary12">Day 12: Create action plan for setting that boundary - when, how, what you'll say</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary13">
+                    <label for="diary13">Day 13: List green flags you want in future connections - be specific</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary14">
+                    <label for="diary14">Day 14: Reflect on progress - how has your self-perception shifted?</label>
+                </div>
+
+                <p><strong>Week 3: Integration & Commitment</strong></p>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary15">
+                    <label for="diary15">Day 15: Practice one boundary script from Module 4 out loud - hear yourself saying it</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary16">
+                    <label for="diary16">Day 16: Reach out to someone who supports your growth - express gratitude</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary17">
+                    <label for="diary17">Day 17: Write about your ideal support circle - who's in it and why?</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary18">
+                    <label for="diary18">Day 18: Identify one concrete step to attract that ideal circle</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary19">
+                    <label for="diary19">Day 19: Reflect on how boundaries have improved your life already</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary20">
+                    <label for="diary20">Day 20: Write your commitment to maintaining these standards - make it a promise to yourself</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="diary21">
+                    <label for="diary21">Day 21: Celebrate your journey! List 3 major shifts you've noticed in your mindset</label>
+                </div>
+            </div>
+
+            <h3>Building a Support Network</h3>
+            <ul>
+                <li><strong>Join safe women's groups:</strong> Community centers, gyms, hobby groups focused on your interests</li>
+                <li><strong>Online communities:</strong> Forums and groups specifically for empowerment (but vet them carefully)</li>
+                <li><strong>Find mentors:</strong> Women who embody the boundaries and standards you're building</li>
+                <li><strong>Accountability partnerships:</strong> One-on-one relationships with like-minded women working on similar goals</li>
+                <li><strong>Workshops and events:</strong> Personal growth seminars, self-defense classes, empowerment conferences</li>
+                <li><strong>Professional support:</strong> Therapists who specialize in boundary-setting and healthy relationships</li>
+                <li><strong>Volunteer:</strong> Organizations supporting women - building community while giving back</li>
+            </ul>
+
+    </div>
+
+    <footer>
+        <h3>THINKEXPOSED</h3>
+        <p>Your Shield in Modern Society | 2025 Edition</p>
+    </footer>
+    </div>
+
+    <script>
+        function scrollToModule(moduleId) {
+            const element = document.getElementById(moduleId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        window.addEventListener('scroll', function() {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            checkboxes.forEach(checkbox => {
+                const checkboxId = checkbox.id;
+                if (checkboxId) {
+                    const saved = localStorage.getItem('think_' + checkboxId);
+                    if (saved === 'true') checkbox.checked = true;
+                    checkbox.addEventListener('change', function() {
+                        localStorage.setItem('think_' + checkboxId, this.checked);
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
